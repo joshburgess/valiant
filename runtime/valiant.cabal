@@ -90,16 +90,16 @@ library
     , base                  >=4.17    && <5
     , bytestring            >=0.11    && <0.13
     , text                  >=2.0     && <2.2
-    , containers            >=0.6     && <0.8
+    , containers            >=0.6     && <0.9
     , hashable              >=1.4     && <1.6
     , vector                >=0.13    && <0.14
-    , time                  >=1.12    && <1.15
+    , time                  >=1.12    && <1.16
     , deepseq               >=1.4     && <1.6
 
     -- Binary codec helpers
     , scientific            >=0.3     && <0.4
     , uuid-types            >=1.0     && <1.1
-    , aeson                 >=2.1     && <2.3
+    , aeson                 >=2.1     && <2.4
 
     -- Concurrency (for Streaming, Notify)
     , async                 >=2.2     && <2.3
@@ -143,9 +143,9 @@ test-suite valiant-test
     , base           >=4.17 && <5
     , bytestring
     , containers
-    , hedgehog       >=1.2  && <1.6
+    , hedgehog       >=1.2  && <1.8
     , hspec          >=2.11 && <2.13
-    , hspec-hedgehog >=0.1  && <0.3
+    , hspec-hedgehog >=0.1  && <0.4
     , valiant
     , pg-wire
     , pg-wire:mockserver
@@ -186,12 +186,12 @@ test-suite valiant-integration
     , bytestring
     , containers
     , hspec        >=2.11 && <2.13
-    , nothunks     >=0.1  && <0.3
+    , nothunks     >=0.1  && <0.4
     , valiant
     , pg-wire
     , stm          >=2.5  && <2.6
     , text
-    , time         >=1.12 && <1.15
+    , time         >=1.12 && <1.16
     , vector
 
   -- Requires DATABASE_URL. Run with:
