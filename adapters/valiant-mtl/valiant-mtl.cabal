@@ -63,7 +63,7 @@ library
     , valiant         >=0.1  && <0.2
     , mtl             >=2.2  && <2.4
     , pg-wire         >=0.2  && <0.3
-    , time            >=1.12 && <1.15
+    , time            >=1.12 && <1.16
     , transformers    >=0.6  && <0.7
     , vector          >=0.12 && <0.14
 
