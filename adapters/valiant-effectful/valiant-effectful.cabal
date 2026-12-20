@@ -67,7 +67,7 @@ library
 
   build-depends:
     , base            >=4.17 && <5
-    , effectful-core  >=2.3  && <2.7
+    , effectful-core  >=2.3  && <2.8
     , valiant         >=0.1  && <0.2
     , pg-wire         >=0.2  && <0.3
     , vector          >=0.12 && <0.14
@@ -89,7 +89,7 @@ test-suite valiant-effectful-test
   build-depends:
     , base            >=4.17 && <5
     , bytestring      >=0.11 && <0.13
-    , effectful-core   >=2.3  && <2.7
+    , effectful-core   >=2.3  && <2.8
     , hspec           >=2.11 && <2.13
     , valiant
     , valiant-effectful
